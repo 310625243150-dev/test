@@ -9,10 +9,10 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       {clinic.logoImage ? (
         <img
           src={clinic.logoImage}
-          alt=""
+          alt={`${clinic.name} Logo`}
           width={40}
           height={40}
-          className="h-10 w-10 shrink-0 rounded-xl object-contain"
+          className="h-10 w-10 shrink-0 rounded-xl object-contain bg-white p-0.5 shadow-soft border border-border/40"
         />
       ) : (
         <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground shadow-soft">

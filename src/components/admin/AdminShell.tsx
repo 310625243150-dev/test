@@ -96,9 +96,18 @@ export function AdminShell({ children }: { children: ReactNode }) {
           >
             {open ? <Menu className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </Button>
-          <div className="min-w-0">
-            <p className="truncate text-sm font-bold text-foreground sm:text-base">{clinic.name}</p>
-            <p className="text-xs text-muted-foreground">Clinic Admin</p>
+          <div className="flex items-center gap-2.5 min-w-0">
+            {clinic.logoImage ? (
+              <img
+                src={clinic.logoImage}
+                alt=""
+                className="h-9 w-9 shrink-0 rounded-lg object-contain bg-white p-0.5 shadow-soft border border-border/40"
+              />
+            ) : null}
+            <div className="min-w-0">
+              <p className="truncate text-sm font-bold text-foreground sm:text-base">{clinic.name}</p>
+              <p className="text-xs text-muted-foreground">Clinic Admin</p>
+            </div>
           </div>
           <div className="ml-auto flex items-center gap-2">
             <span className="hidden max-w-[200px] truncate text-sm text-muted-foreground sm:inline">

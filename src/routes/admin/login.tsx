@@ -92,6 +92,13 @@ function AdminLogin() {
     <div className="flex min-h-screen items-center justify-center bg-muted/40 px-4 py-12">
       <div className="w-full max-w-md rounded-2xl border border-border bg-background p-8 shadow-sm">
         <div className="mb-6 text-center">
+          {clinic.logoImage ? (
+            <img
+              src={clinic.logoImage}
+              alt=""
+              className="mx-auto mb-3 h-14 w-14 rounded-2xl bg-white p-1 object-contain shadow-soft border border-border/40"
+            />
+          ) : null}
           <p className="text-lg font-bold text-foreground">{clinic.name}</p>
           <p className="text-sm text-muted-foreground">Clinic Admin</p>
         </div>

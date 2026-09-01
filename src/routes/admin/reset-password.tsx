@@ -50,8 +50,19 @@ function ResetPassword() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-muted/40 px-4 py-12">
       <div className="w-full max-w-md rounded-2xl border border-border bg-background p-8 shadow-sm">
-        <p className="text-lg font-bold text-foreground">Set a new password</p>
-        <p className="mb-6 text-sm text-muted-foreground">{clinic.name} — Clinic Admin</p>
+        <div className="mb-6 flex items-center gap-3">
+          {clinic.logoImage ? (
+            <img
+              src={clinic.logoImage}
+              alt=""
+              className="h-11 w-11 shrink-0 rounded-xl bg-white p-1 object-contain shadow-soft border border-border/40"
+            />
+          ) : null}
+          <div>
+            <p className="text-lg font-bold text-foreground">Set a new password</p>
+            <p className="text-sm text-muted-foreground">{clinic.name} — Clinic Admin</p>
+          </div>
+        </div>
 
         {error && (
           <div className="mb-4 flex items-start gap-2 rounded-xl border border-destructive/30 bg-destructive/5 p-3 text-sm text-destructive">

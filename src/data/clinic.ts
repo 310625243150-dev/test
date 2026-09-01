@@ -6,6 +6,7 @@ import heroDental from "@/assets/hero-dental.jpg";
 import reception from "@/assets/gallery-dental-reception.jpg";
 import room from "@/assets/gallery-dental-room.jpg";
 import sterile from "@/assets/gallery-dental-sterile.jpg";
+import logoImageFile from "@/assets/logo.png";
 
 /**
  * ============================================================================
@@ -36,8 +37,8 @@ export const clinic = {
 
   /** Lucide icon name used as the logo mark (see src/components/site/icons.ts). */
   logoIcon: "Smile" as const,
-  /** Optional image logo — set a path to override the icon mark. */
-  logoImage: "" as string,
+  /** Official clinic logo image mark. */
+  logoImage: logoImageFile as string,
 
   address: {
     /** EDITABLE PLACEHOLDER — replace with the clinic's exact street address. */
